@@ -104,7 +104,7 @@ These are all the lines I added to the config.txt file for the Macintosh Classic
 
 > `* 3 - ground ¦ 10 - GPIO5 HSYNC`
 
-> `* 4 - ground ¦ 11 - GPIO3 VSYNC`
+> `* 4 - ground ¦ 11 - GPIO3 VSYNC` **_side with notch_**
 
 > `* 5 - ground ¦ 12 - blank `
 
