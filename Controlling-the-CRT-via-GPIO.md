@@ -40,7 +40,10 @@ Note that both DTOs are already installed by default. They are located in the fo
 
 As mentioned earlier, the DPI mode can be configured by placing special attributes in the config.txt file. I wrote this small Java application that’ll allow you to quickly enter all the necessary information. It will then generate the attributes for you, and you only need to add them to the config.txt file:
 
-This tool is universal and can also be used to create the configuration properties for other displays. The various fields and parameters are explained on the app’s download page. I used the following two attributes for the Macintosh Classic CRT:
+This tool is universal and can also be used to create the configuration properties for other displays. The various fields and parameters are explained on the app’s download page. 
+> https://nerdhut.de/software/raspberry-pi-dpi-calculator/
+
+I used the following two attributes for the Macintosh Classic CRT:
 
 * `dpi_output_format=0x76017`
 * `dpi_timings=512 0 14 178 0 342 0 0 4 24 0 0 0 60 0 15667200 1`
