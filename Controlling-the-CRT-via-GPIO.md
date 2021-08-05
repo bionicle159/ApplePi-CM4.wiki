@@ -20,14 +20,15 @@ dtparam=spi=on`
 
 They should now look like this:
 
-`# dtparam=i2c_arm=on
-# dtparam=spi=on`
+` # dtparam=i2c_arm=on`
+`  # dtparam=spi=on`
 Once that’s done, put the GPIO in the Alt2 mode by loading the DTO:
 
-`# 24-Bit mode
-dtoverlay=dpi24
-# 18-Bit mode
-# dtoverlay=dpi18`
+`# 24-Bit mode`
+`dtoverlay=dpi24`
+`# 18-Bit mode`
+`# dtoverlay=dpi18`
+
 Note that both DTOs are already installed by default. They are located in the following folder:
 
 `/boot/overlays`
