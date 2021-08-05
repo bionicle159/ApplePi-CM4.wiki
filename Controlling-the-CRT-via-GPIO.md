@@ -123,5 +123,9 @@ The Mac Classic’s display is a one-bit monochrome display, so I used a single 
 
 ![Rough Circuit Diagram](https://nerdhutblog.files.wordpress.com/2020/03/rpi-dpi-connections.png)
 
+# Quick Breadboard Circuit (source = user:joefamoustoo)
+
+![](https://i.imgur.com/nyPVlf6.jpeg)
+
 **For further information, refer to the original Nerdhut article**
 > https://nerdhut.de/2020/03/17/raspberry-pi-dpi-control-crt/
